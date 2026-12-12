@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+    <title>Contact • Mohammad Sagor Hawlader</title>
+    <meta name="description" content="Get in touch with Mohammad Sagor Hawlader for Full Stack Web Development, AI Automation, or AI Video projects.">
+    <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.css">
+    <link rel="stylesheet" href="assets/css/styleguide.css">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-barba="wrapper" class="is-loading">
+
+    <div class="loading-container">
+        <div class="loading-screen">
+            <div class="rounded-div-wrap top"><div class="rounded-div"></div></div>
+            <div class="loading-words">
+                <h2 class="active"><div class="dot"></div>Contact</h2>
+            </div>
+            <div class="rounded-div-wrap bottom"><div class="rounded-div"></div></div>
+        </div>
+    </div>
+
+    <div class="btn-hamburger">
+        <div class="btn-click magnetic" data-strength="35" data-strength-text="15">
+            <div class="btn-fill"></div>
+            <div class="hamburger-lines"></div>
+        </div>
+    </div>
+    <div class="fixed-nav-back"></div>
+    <nav class="fixed-nav">
+        <div class="fixed-nav-rounded-div">
+            <div class="rounded-div-wrap"><div class="rounded-div"></div></div>
+        </div>
+        <div class="fixed-nav-inner">
+            <h5>Navigation</h5>
+            <ul class="nav-links">
+                <li data-nav="home"><a href="index.html">Home</a></li>
+                <li data-nav="work"><a href="work.html">Work</a></li>
+                <li data-nav="about"><a href="about.html">About</a></li>
+                <li class="active" data-nav="contact"><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+        <div class="fixed-nav-bottom">
+            <h5>Socials</h5>
+            <ul>
+                <li><a href="https://github.com/mdsagorhawlader888" target="_blank" rel="noopener">GitHub</a></li>
+                <li><a href="https://www.facebook.com/profile.php?id=61597007399913" target="_blank" rel="noopener">Facebook</a></li>
+                <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+                <li><a href="https://www.instagram.com/mdsagorhawlader888/" target="_blank" rel="noopener">Instagram</a></li>
+                <li><a href="https://x.com/mdsagorhaw" target="_blank" rel="noopener">Twitter</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main id="contact" data-barba="container" data-barba-namespace="contact" class="theme-dark" style="background-color: var(--color-dark); color: var(--color-light);">
+        <div class="main-wrap" data-scroll-container>
+        <div class="nav-bar">
+            <a href="index.html" class="credits-top magnetic" data-strength="20" data-strength-text="10">
+                <span class="credit-copy">©</span>
+                <span class="cbd">
+                    <span class="code-by">Code by </span>
+                    <span class="dennis">
+                        <span class="dennis-span">Mohammad Sagor</span>
+                        <span class="snellenberg"> Hawlader</span>
+                    </span>
+                </span>
+            </a>
+            <ul class="links-wrap">
+                <li class="btn-link"><a href="work.html">Work</a></li>
+                <li class="btn-link"><a href="about.html">About</a></li>
+                <li class="btn-link active"><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <header class="page-header theme-dark" data-scroll-section>
+            <div class="container medium">
+                <div class="footer-title-row once-in">
+                    <span class="footer-avatar"><img src="assets/img/hero-sage-wide.jpg" alt="Mohammad Sagor Hawlader"></span>
+                    <h1>Let’s start a</h1>
+                </div>
+                <h1 class="once-in">project together</h1>
+            </div>
+        </header>
+
+        <section data-scroll-section>
+            <div class="container medium">
+                <div class="contact-grid once-in">
+                    <form id="contactForm">
+                        <div class="form-col">
+                            <h5>01</h5>
+                            <div class="form-field-wrap">
+                                <label for="name">What's your name?</label>
+                                <input class="field" id="name" name="name" type="text" placeholder="John Doe *" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <h5>02</h5>
+                            <div class="form-field-wrap">
+                                <label for="email">What's your email?</label>
+                                <input class="field" id="email" name="email" type="email" placeholder="john@example.com *" required>
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <h5>03</h5>
+                            <div class="form-field-wrap">
+                                <label for="service">What services are you looking for?</label>
+                                <input class="field" id="service" name="service" type="text" placeholder="Web Development, AI Automation, AI Video...">
+                            </div>
+                        </div>
+                        <div class="form-col">
+                            <h5>04</h5>
+                            <div class="form-field-wrap">
+                                <label for="message">Your message</label>
+                                <textarea class="field" id="message" name="message" rows="5" placeholder="Hello Sagor, can you help me with ... *" required></textarea>
+                            </div>
+                        </div>
+                        <div style="margin-top: 2.5em;">
+                            <div class="btn btn-round">
+                                <button type="submit" class="btn-click magnetic" style="border: none;" data-strength="40" data-strength-text="20">
+                                    <div class="btn-fill"></div>
+                                    <span class="btn-text"><span class="btn-text-inner">Send it!</span></span>
+                                </button>
+                            </div>
+                            <p id="formStatus" class="form-status" aria-live="polite"></p>
+                        </div>
+                    </form>
+
+                    <aside class="contact-sidebar">
+                        <h5>Contact Details</h5>
+                        <ul>
+                            <li><a href="mailto:mdsagorhawlader888@gmail.com">mdsagorhawlader888@gmail.com</a></li>
+                            <li><a href="tel:+8801627396724">+880 1627-396724</a></li>
+                        </ul>
+
+                        <h5>Location</h5>
+                        <ul>
+                            <li>Dhaka, Bangladesh</li>
+                            <li id="timeSpan">--:-- GMT+6</li>
+                        </ul>
+
+                        <h5>Socials</h5>
+                        <ul>
+                            <li><a href="https://github.com/mdsagorhawlader888" target="_blank" rel="noopener">GitHub</a></li>
+                            <li><a href="https://www.facebook.com/profile.php?id=61597007399913" target="_blank" rel="noopener">Facebook</a></li>
+                            <li><a href="#" target="_blank" rel="noopener">LinkedIn</a></li>
+                            <li><a href="https://www.instagram.com/mdsagorhawlader888/" target="_blank" rel="noopener">Instagram</a></li>
+                            <li><a href="https://x.com/mdsagorhaw" target="_blank" rel="noopener">Twitter</a></li>
+                        </ul>
+                    </aside>
+                </div>
+            </div>
+        </section>
+        </div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.9.1/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@barba/core@2.10.3"></script>
+    <script src="https://cdn.jsdelivr.net/npm/locomotive-scroll@4.1.4/dist/locomotive-scroll.min.js"></script>
+    <script defer src="assets/js/index.js"></script>
+</body>
+</html>
