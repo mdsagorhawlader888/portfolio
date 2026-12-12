@@ -364,7 +364,6 @@ function initScript() {
     initScrolltriggerAnimations();
     initWorkFilter();
     initWorkViewToggle();
-    initProjectPage();
     initContactForm();
     initTimeZone();
 }
@@ -813,117 +812,5 @@ function initTimeZone() {
     updateTime();
     if (window._clockInterval) clearInterval(window._clockInterval);
     window._clockInterval = setInterval(updateTime, 1000);
-}
-
-/* -------------------------------------------
-   Dynamic Project Case Study Hydration
-------------------------------------------- */
-const PROJECTS = [
-    {
-        slug: "aks-automation",
-        title: "AKS Automation",
-        role: "AI Automation & Architecture",
-        stack: "Python, Agentic AI, Workflow Engine",
-        year: "2026",
-        subtitle: "AI-Powered Workflow Automation & Architecture Platform",
-        description: "Designed and engineered an intelligent workflow automation system connecting LLM agent routers, webhook triggers, conditional logic, and database pipelines to eliminate manual operational bottlenecks.",
-        image: "assets/img/project-automation.jpg",
-        link: "https://github.com/mdsagorhawlader888"
-    },
-    {
-        slug: "bean-and-brew",
-        title: "Bean & Brew",
-        role: "Specialty Coffee & E-Commerce",
-        stack: "Full Stack Web, Database, Responsive UI",
-        year: "2026",
-        subtitle: "Specialty Coffee Platform & Online Ordering Experience",
-        description: "Crafted a warm, editorial specialty coffee storefront featuring an interactive menu, cart management, and end-to-end online ordering across desktop and mobile.",
-        image: "assets/img/project-coffee.jpg",
-        link: "https://github.com/mdsagorhawlader888/Coffee-Shop"
-    },
-    {
-        slug: "gift-com",
-        title: "GIFT.COM",
-        role: "Enterprise E-Commerce Platform",
-        stack: "TypeScript, Secure API, Full Stack",
-        year: "2026",
-        subtitle: "Curated Gifting Marketplace & E-Commerce Architecture",
-        description: "Built a full-stack e-commerce platform with curated product filtering, shopping cart state, secure backend APIs, and input validation designed for high-conversion online retail.",
-        image: "assets/img/project-ecommerce.jpg",
-        link: "https://github.com/mdsagorhawlader888"
-    },
-    {
-        slug: "skylink-pc-controller",
-        title: "SkyLink PC Controller",
-        role: "Remote Control & Automation",
-        stack: "Node.js, WebSockets, Windows Bridge",
-        year: "2026",
-        subtitle: "Low-Latency Remote PC Management & Control System",
-        description: "Developed a real-time remote desktop streaming, hardware telemetry, process management, and mobile touch control system for managing Windows workstations remotely.",
-        image: "assets/img/project-pccontroller.jpg",
-        link: "https://github.com/mdsagorhawlader888"
-    },
-    {
-        slug: "roktodip",
-        title: "Roktodip (রক্তদ্বীপ)",
-        role: "Full Stack Web App",
-        stack: "React, Node.js, Geo-Search",
-        year: "2026",
-        subtitle: "Bhola District Blood Donation & Emergency Network",
-        description: "A community health platform connecting blood donors and emergency patients across Bhola District with blood-group filtering, upazila-level search, and hospital hotlines.",
-        image: "assets/img/project-roktodip.jpg",
-        link: "https://github.com/mdsagorhawlader888"
-    },
-    {
-        slug: "ai-video-studio",
-        title: "AI Video Studio",
-        role: "AI Video Creation & Direction",
-        stack: "Generative Video, Motion Design, AI Pipelines",
-        year: "2026",
-        subtitle: "Generative Video Production & AI Editorial Platform",
-        description: "End-to-end AI-powered video creation combining prompt engineering, camera-motion direction, multi-track timeline editing, and automated rendering.",
-        image: "assets/img/project-aivideo.jpg",
-        link: "contact.html"
-    }
-];
-
-function initProjectPage() {
-    const titleEl = document.querySelector("#projectTitle");
-    if (!titleEl) return;
-
-    const params = new URLSearchParams(window.location.search);
-    const hashSlug = window.location.hash ? window.location.hash.replace(/^#/, "") : "";
-    const slug = hashSlug || params.get("slug") || "aks-automation";
-    const idx = Math.max(0, PROJECTS.findIndex((p) => p.slug === slug));
-    const project = PROJECTS[idx];
-    const nextProject = PROJECTS[(idx + 1) % PROJECTS.length];
-
-    document.title = `${project.title} • Mohammad Sagor Hawlader`;
-    titleEl.textContent = project.title;
-    select("#projectRole").textContent = project.role;
-    select("#projectStack").textContent = project.stack;
-    select("#projectYear").textContent = project.year;
-    select("#projectSubtitle").textContent = project.subtitle;
-    select("#projectDescription").textContent = project.description;
-
-    const imgEl = select("#projectImage");
-    imgEl.src = project.image;
-    imgEl.alt = project.title;
-
-    const linkEl = select("#projectLink");
-    linkEl.href = project.link;
-    if (project.link.startsWith("http")) {
-        linkEl.target = "_blank";
-        linkEl.rel = "noopener";
-    } else {
-        linkEl.removeAttribute("target");
-        linkEl.removeAttribute("rel");
-    }
-
-    select("#nextProjectLink").href = `project.html#${nextProject.slug}`;
-    select("#nextProjectTitle").textContent = nextProject.title;
-    const nextImgEl = select("#nextProjectImage");
-    nextImgEl.src = nextProject.image;
-    nextImgEl.alt = nextProject.title;
 }
 
